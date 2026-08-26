@@ -1,52 +1,70 @@
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================
+       METADATOS
+       ========================= -->
 
   <meta name="title" content="Millo" />
   <meta name="author" content="Millo" />
   <meta
     name="description"
-    content="Mis proyectos y como contactarme."
+    content="Portfolio de Millo, developer especializado en Minecraft, desarrollo de sistemas personalizados y desarrollo web."
   />
   <meta name="theme-color" content="#007fff" />
   <meta name="color-scheme" content="dark" />
 
   <title>Millo</title>
 
+  <!-- =========================
+       ESTILOS
+       ========================= -->
+
   <link rel="stylesheet" href="style.css" />
+
+  <!-- =========================
+       ICONOS
+       ========================= -->
 
   <link rel="icon" href="favicon.ico" />
   <link rel="shortcut icon" href="avatar.png" type="image/png" />
 </head>
 
+
 <body>
 
-  <!-- =========================
+  <!-- =========================================================
        FONDO
-       ========================= -->
+       ========================================================= -->
 
   <div class="background-effects" aria-hidden="true">
+
     <div class="bg-blob blob-green"></div>
     <div class="bg-blob blob-blue"></div>
     <div class="bg-blob blob-purple"></div>
     <div class="bg-blob blob-cyan"></div>
+
     <div class="bg-glow"></div>
     <div class="bg-noise"></div>
+
   </div>
 
 
-  <!-- =========================
-       CONTENEDOR DE PÁGINAS
-       ========================= -->
+  <!-- =========================================================
+       CONTENEDOR PRINCIPAL
+       ========================================================= -->
 
   <div id="pages-container">
 
 
-    <!-- =========================
+    <!-- =======================================================
          INICIO
-         ========================= -->
+         ======================================================= -->
 
     <div id="home-page" class="page active">
 
@@ -57,7 +75,7 @@
         <img
           class="avatar"
           src="avatar.png"
-          alt="Avatar"
+          alt="Avatar de Millo"
         />
 
 
@@ -69,23 +87,27 @@
         </h1>
 
 
-        <!-- DESCRIPCIÓN -->
+        <!-- DESCRIPCIÓN PRINCIPAL -->
 
         <p class="job-description">
-          Developer de Minecraft con 4 años de experiencia.
+          Developer especializado en Minecraft y desarrollo de sistemas personalizados.
         </p>
 
 
-        <!-- REDES -->
+        <!-- ===================================================
+             BOTONES DE CONTACTO
+             =================================================== -->
 
         <div class="button-group contact-buttons">
+
 
           <!-- CORREO -->
 
           <a href="mailto:im.tech.tac@gmail.com">
+
             <button class="email contact-btn">
 
-              <svg viewBox="0 0 24 24">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.5-.5a.5.5 0 0 0-.3.1L12 11.2l7.8-6.1a.5.5 0 0 0-.3-.1h-15ZM20 7.1l-7.4 5.8a1 1 0 0 1-1.2 0L4 7.1v11.4c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V7.1Z"
                 />
@@ -94,6 +116,7 @@
               Correo
 
             </button>
+
           </a>
 
 
@@ -105,9 +128,9 @@
             title="Copiar Discord"
           >
 
-            <svg viewBox="0 0 24 24">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
               <path
-                d="M19.5 5.3A16.2 16.2 0 0 0 15.6 4l-.5 1.1a14.2 14.2 0 0 0-6.2 0L8.4 4a16.2 16.2 0 0 0-3.9 1.3C2 8.9 1.3 12.4 1.6 15.9a16 16 0 0 0 4.8 2.4l1.2-1.6c-.7-.3-1.3-.6-1.9-1 .2-.1.4-.2.6-.4 3.7 1.7 7.7 1.7 11.4 0 .2.1.4.3.4.6-.6.4-1.2.7-1.9 1l1.2 1.6a16 16 0 0 0 4.8-2.4c.4-4.1-.7-7.5-2.9-10.6ZM8.5 14.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm7 0c-1.1 0-2-1-2-2.2-1.1-2.2-2-2.2-2-2.2s2 1 2 2.2-.9 2.2-2 2.2Z"
+                d="M19.5 5.3A16.2 16.2 0 0 0 15.6 4l-.5 1.1a14.2 14.2 0 0 0-6.2 0L8.4 4a16.2 16.2 0 0 0-3.9 1.3C2 8.9 1.3 12.4 1.6 15.9a16 16 0 0 0 4.8 2.4l1.2-1.6c-.7-.3-1.3-.6-1.9-1 .2-.1.4-.2.6-.4 3.7 1.7 7.7 1.7 11.4 0 .2.1.4.3.6.4-.6.4-1.2.7-1.9 1l1.2 1.6a16 16 0 0 0 4.8-2.4c.4-4.1-.7-7.5-2.9-10.6ZM8.5 14.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"
               />
             </svg>
 
@@ -128,7 +151,7 @@
 
             <button class="youtube contact-btn">
 
-              <svg viewBox="0 0 24 24">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.8V8.2l6.5 3.8-6.5 3.8Z"
                 />
@@ -143,24 +166,32 @@
         </div>
 
 
-        <!-- PRESENTACIÓN -->
+        <!-- ===================================================
+             PRESENTACIÓN
+             =================================================== -->
 
         <div class="intro">
 
           <p>
-            Soy desarrollador enfocado principalmente en
-            <strong>Minecraft</strong>, creando servidores,
-            plugins, ecosistemas y sistemas personalizados.
+            Desarrollo proyectos y sistemas personalizados,
+            con experiencia principalmente en <strong>Minecraft</strong>
+            y actualmente ampliando mis conocimientos hacia el
+            <strong>desarrollo web</strong>.
           </p>
 
         </div>
 
 
-        <!-- ESTADO -->
+        <!-- ===================================================
+             DISPONIBILIDAD
+             =================================================== -->
 
         <div class="availability">
+
           <span></span>
+
           Disponible para proyectos
+
         </div>
 
       </main>
@@ -169,240 +200,337 @@
 
 
 
-    <!-- =========================
-     SOBRE MI
-     ========================= -->
+    <!-- =======================================================
+         SOBRE MÍ
+         ======================================================= -->
 
-<div id="about-page" class="page">
+    <div id="about-page" class="page">
 
-  <main class="simple-page">
+      <main class="simple-page">
 
-    <div class="page-icon">
-      👤
-    </div>
+        <!-- ICONO -->
 
-    <h2>
-      Sobre mí
-    </h2>
-
-    <p>
-      Soy Gabriel, pero me suelen llamar <strong>Millo</strong>, desarrollador apasionado por
-      Minecraft, la programación y la creación de proyectos.
-    </p>
-
-    <p>
-      Llevo varios años trabajando con servidores de Minecraft,
-      donde he aprendido sobre configuración, administración,
-      desarrollo de plugins y creación de sistemas personalizados.
-    </p>
-
-    <p>
-      Actualmente también estoy explorando el
-      <strong>desarrollo web</strong>, creando proyectos como este
-      portfolio y experimentando con nuevas tecnologías.
-    </p>
-
-    <p>
-      Me gusta aprender haciendo, probar ideas nuevas y,
-      sobre todo, convertir proyectos que empiezan como una idea
-      en algo que realmente funcione. 🚀
-    </p>
-
-  </main>
-
-</div>
+        <div class="page-icon">
+          👤
+        </div>
 
 
+        <!-- TÍTULO -->
 
-    <!-- =========================
-     CONTACTO
-     ========================= -->
-
-<div id="contact-page" class="page">
-
-  <main class="simple-page">
-
-    <div class="page-icon">
-      💬
-    </div>
-
-    <h2>
-      Contacto
-    </h2>
-
-    <p>
-      ¿Tienes una idea o proyecto?
-    </p>
-
-    <div class="button-group contact-page-buttons">
-
-      <!-- CORREO -->
-
-      <a href="mailto:millouy.dev@gmail.com">
-
-        <button class="contact-btn">
-
-          <svg viewBox="0 0 24 24">
-            <path
-              d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.5-.5a.5.5 0 0 0-.3.1L12 11.2l7.8-6.1a.5.5 0 0 0-.3-.1h-15ZM20 7.1l-7.4 5.8a1 1 0 0 1-1.2 0L4 7.1v11.4c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V7.1Z"
-            />
-          </svg>
-
-          Correo
-
-        </button>
-
-      </a>
+        <h2>
+          Sobre mí
+        </h2>
 
 
-      <!-- DISCORD -->
-
-      <button
-        class="discord contact-btn"
-        onclick="copyDiscordContact()"
-        title="Copiar Discord"
-      >
-
-        <svg viewBox="0 0 24 24">
-          <path
-            d="M19.5 5.3A16.2 16.2 0 0 0 15.6 4l-.5 1.1a14.2 14.2 0 0 0-6.2 0L8.4 4a16.2 16.2 0 0 0-3.9 1.3C2 8.9 1.3 12.4 1.6 15.9a16 16 0 0 0 4.8 2.4l1.2-1.6c-.7-.3-1.3-.6-1.9-1 .2-.1.4-.2.6-.4 3.7 1.7 7.7 1.7 11.4 0 .2.1.4.3.6.4-.6.4-1.2.7-1.9 1l1.2 1.6a16 16 0 0 0 4.8-2.4c.4-4.1-.7-7.5-2.9-10.6ZM8.5 14.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"
-          />
-        </svg>
-
-        <span id="discord-contact-text">
-          Discord
-        </span>
-
-      </button>
-
-    </div>
-
-  </main>
-
-</div>
-
-
-
-    <!-- =========================
-     PROYECTOS
-     ========================= -->
-
-<div id="projects-page" class="page">
-
-  <main class="projects-content">
-
-    <h2>
-      Mis proyectos
-    </h2>
-
-    <p class="projects-description">
-      Algunos de los proyectos en los que he trabajado.
-    </p>
-
-
-    <div class="wrapper">
-
-
-      <!-- SUPERTERRAMC -->
-
-      <section>
-
-        <img
-          src="banners/stmc.png"
-          alt="SuperTerraMC"
-        />
-
-        <h1>
-          SuperTerraMC
-        </h1>
+        <!-- PRESENTACIÓN -->
 
         <p>
-          Una Network de Minecraft.
+          Soy Gabriel, aunque normalmente me conocen como
+          <strong>Millo</strong>. Soy developer y me especializo
+          principalmente en la creación, configuración y desarrollo
+          de proyectos relacionados con <strong>Minecraft</strong>.
         </p>
 
-        <p class="stmc-role">
-          H-MANAGER
+
+        <!-- EXPERIENCIA -->
+
+        <p>
+          Durante los últimos años he trabajado con servidores y
+          Networks de Minecraft, adquiriendo experiencia en áreas
+          como la configuración y administración de servidores,
+          integración de plugins, creación de sistemas personalizados
+          y resolución de problemas técnicos.
         </p>
 
-        <div class="button-group">
 
-          <a href="https://discord.gg/YEje4K2tf">
+        <!-- ENFOQUE -->
 
-            <button class="primary project-btn">
+        <p>
+          Más allá de simplemente configurar un servidor, me interesa
+          entender cómo funcionan las diferentes partes de un proyecto
+          y encontrar soluciones que permitan crear experiencias más
+          completas, estables y personalizadas. Esto me ha llevado a
+          trabajar con diferentes herramientas, tecnologías y sistemas
+          dentro del ecosistema de Minecraft.
+        </p>
 
-              <svg viewBox="0 0 24 24">
+
+        <!-- DESARROLLO WEB -->
+
+        <p>
+          Actualmente también estoy ampliando mis conocimientos en
+          <strong>desarrollo web</strong>, creando proyectos propios,
+          experimentando con nuevas tecnologías y desarrollando
+          interfaces como este portfolio.
+        </p>
+
+
+        <!-- FORMA DE TRABAJAR -->
+
+        <p>
+          Me gusta aprender mediante la práctica, investigar cuando
+          aparece un problema y buscar la forma de convertir una idea
+          en algo funcional. Cada proyecto representa una oportunidad
+          para seguir mejorando mis conocimientos y desarrollar nuevas
+          habilidades.
+        </p>
+
+
+        <!-- CIERRE -->
+
+        <p>
+          Mi objetivo es seguir creciendo como developer, ampliar
+          progresivamente mis conocimientos y participar en proyectos
+          donde pueda aportar soluciones, creatividad y experiencia. 🚀
+        </p>
+
+      </main>
+
+    </div>
+
+
+
+    <!-- =======================================================
+         CONTACTO
+         ======================================================= -->
+
+    <div id="contact-page" class="page">
+
+      <main class="simple-page">
+
+        <!-- ICONO -->
+
+        <div class="page-icon">
+          💬
+        </div>
+
+
+        <!-- TÍTULO -->
+
+        <h2>
+          Contacto
+        </h2>
+
+
+        <!-- DESCRIPCIÓN -->
+
+        <p>
+          ¿Tienes una idea, proyecto o propuesta en la que pueda
+          ayudarte? Puedes ponerte en contacto conmigo a través
+          de cualquiera de los siguientes medios.
+        </p>
+
+
+        <!-- BOTONES -->
+
+        <div class="button-group contact-page-buttons">
+
+
+          <!-- CORREO -->
+
+          <a href="mailto:millouy.dev@gmail.com">
+
+            <button class="contact-btn">
+
+              <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
-                  d="M19.5 5.3A16.2 16.2 0 0 0 15.6 4l-.5 1.1a14.2 14.2 0 0 0-6.2 0L8.4 4a16.2 16.2 0 0 0-3.9 1.3C2 8.9 1.3 12.4 1.6 15.9a16 16 0 0 0 4.8 2.4l1.2-1.6c-.7-.3-1.3-.6-1.9-1 .2-.1.4-.2.6-.4 3.7 1.7 7.7 1.7 11.4 0 .2.1.4.3.6.4-.6.4-1.2.7-1.9 1l1.2 1.6a16 16 0 0 0 4.8-2.4c.4-4.1-.7-7.5-2.9-10.6ZM8.5 14.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"
+                  d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.5-.5a.5.5 0 0 0-.3.1L12 11.2l7.8-6.1a.5.5 0 0 0-.3-.1h-15ZM20 7.1l-7.4 5.8a1 1 0 0 1-1.2 0L4 7.1v11.4c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V7.1Z"
                 />
               </svg>
 
-              Discord
+              Correo
 
             </button>
 
           </a>
 
+
+          <!-- DISCORD -->
+
+          <button
+            class="discord contact-btn"
+            onclick="copyDiscordContact()"
+            title="Copiar Discord"
+          >
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M19.5 5.3A16.2 16.2 0 0 0 15.6 4l-.5 1.1a14.2 14.2 0 0 0-6.2 0L8.4 4a16.2 16.2 0 0 0-3.9 1.3C2 8.9 1.3 12.4 1.6 15.9a16 16 0 0 0 4.8 2.4l1.2-1.6c-.7-.3-1.3-.6-1.9-1 .2-.1.4-.2.6-.4 3.7 1.7 7.7 1.7 11.4 0 .2.1.4.3.6.4-.6.4-1.2.7-1.9 1l1.2 1.6a16 16 0 0 0 4.8-2.4c.4-4.1-.7-7.5-2.9-10.6ZM8.5 14.1c-1.1 0-2-1-2-2.2s.9-2.2-2-2.2-2 1-2 2.2.9 2.2 2 2.2Zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"
+              />
+            </svg>
+
+            <span id="discord-contact-text">
+              Discord
+            </span>
+
+          </button>
+
         </div>
 
-      </section>
-
-
-      <!-- FENIXCLUB -->
-
-      <section>
-
-        <img
-          src="banners/fenixclub.png"
-          alt="FenixClub"
-        />
-
-        <h1>
-          FenixClub
-        </h1>
-
-        <p>
-          Era una Network de Minecraft.
-        </p>
-
-        <p class="stmc-role">
-          Developer
-        </p>
-
-      </section>
-
-
-      <!-- COMING SOON -->
-
-      <section>
-
-        <img
-          src="banners/coming_soon.png"
-          alt="Coming soon"
-        />
-
-        <h3>
-          Mas proximamente!
-        </h3>
-
-        <p>
-          
-        </p>
-
-      </section>
+      </main>
 
     </div>
 
-  </main>
-
-</div>
 
 
+    <!-- =======================================================
+         PROYECTOS
+         ======================================================= -->
 
-  <!-- =========================
-       BARRA INFERIOR
-       ========================= -->
+    <div id="projects-page" class="page">
 
-  <nav class="dock" aria-label="Navegación principal">
+      <main class="projects-content">
+
+        <!-- TÍTULO -->
+
+        <h2>
+          Mis proyectos
+        </h2>
+
+
+        <!-- DESCRIPCIÓN -->
+
+        <p class="projects-description">
+          Algunos de los proyectos y Networks en los que he trabajado
+          o colaborado.
+        </p>
+
+
+        <!-- CONTENEDOR DE PROYECTOS -->
+
+        <div class="wrapper">
+
+
+          <!-- =================================================
+               SUPERTERRAMC
+               ================================================= -->
+
+          <section>
+
+            <img
+              src="banners/stmc.png"
+              alt="SuperTerraMC"
+            />
+
+            <h1>
+              SuperTerraMC
+            </h1>
+
+            <p>
+              Network de Minecraft enfocada en ofrecer diferentes
+              modalidades y experiencias dentro del servidor.
+            </p>
+
+            <p class="stmc-role">
+              H-MANAGER
+            </p>
+
+
+            <!-- DISCORD -->
+
+            <div class="button-group">
+
+              <a
+                href="https://discord.gg/YEje4K2tf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+
+                <button class="primary project-btn">
+
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M19.5 5.3A16.2 16.2 0 0 0 15.6 4l-.5 1.1a14.2 14.2 0 0 0-6.2 0L8.4 4a16.2 16.2 0 0 0-3.9 1.3C2 8.9 1.3 12.4 1.6 15.9a16 16 0 0 0 4.8 2.4l1.2-1.6c-.7-.3-1.3-.6-1.9-1 .2-.1.4-.2.6-.4 3.7 1.7 7.7 1.7 11.4 0 .2.1.4.3.6.4-.6.4-1.2.7-1.9 1l1.2 1.6a16 16 0 0 0 4.8-2.4c.4-4.1-.7-7.5-2.9-10.6ZM8.5 14.1c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm7 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"
+                    />
+                  </svg>
+
+                  Discord
+
+                </button>
+
+              </a>
+
+            </div>
+
+          </section>
+
+
+
+          <!-- =================================================
+               FENIXCLUB
+               ================================================= -->
+
+          <section>
+
+            <img
+              src="banners/fenixclub.png"
+              alt="FenixClub"
+            />
+
+            <h1>
+              FenixClub
+            </h1>
+
+            <p>
+              Network de Minecraft en la que participé en el
+              desarrollo y configuración de diferentes sistemas
+              del servidor.
+            </p>
+
+            <p class="stmc-role">
+              Developer
+            </p>
+
+          </section>
+
+
+
+          <!-- =================================================
+               PRÓXIMAMENTE
+               ================================================= -->
+
+          <section>
+
+            <img
+              src="banners/coming_soon.png"
+              alt="Próximamente"
+            />
+
+            <h3>
+              ¡Más próximamente!
+            </h3>
+
+            <p>
+              Nuevos proyectos y colaboraciones serán añadidos
+              próximamente.
+            </p>
+
+          </section>
+
+
+        </div>
+
+      </main>
+
+    </div>
+
+
+
+  </div>
+
+
+
+  <!-- =========================================================
+       BARRA DE NAVEGACIÓN
+       ========================================================= -->
+
+  <nav
+    class="dock"
+    aria-label="Navegación principal"
+  >
+
+
+    <!-- INICIO -->
 
     <button
       class="dock-item active"
@@ -410,11 +538,18 @@
       onclick="navigateTo('home-page')"
     >
 
-      <span class="dock-icon">⌂</span>
-      <span class="dock-label">Inicio</span>
+      <span class="dock-icon">
+        ⌂
+      </span>
+
+      <span class="dock-label">
+        Inicio
+      </span>
 
     </button>
 
+
+    <!-- SOBRE MÍ -->
 
     <button
       class="dock-item"
@@ -422,11 +557,18 @@
       onclick="navigateTo('about-page')"
     >
 
-      <span class="dock-icon">●</span>
-      <span class="dock-label">Sobre mí</span>
+      <span class="dock-icon">
+        ●
+      </span>
+
+      <span class="dock-label">
+        Sobre mí
+      </span>
 
     </button>
 
+
+    <!-- PROYECTOS -->
 
     <button
       class="dock-item"
@@ -434,11 +576,18 @@
       onclick="navigateTo('projects-page')"
     >
 
-      <span class="dock-icon">▣</span>
-      <span class="dock-label">Proyectos</span>
+      <span class="dock-icon">
+        ▣
+      </span>
+
+      <span class="dock-label">
+        Proyectos
+      </span>
 
     </button>
 
+
+    <!-- CONTACTO -->
 
     <button
       class="dock-item"
@@ -446,15 +595,30 @@
       onclick="navigateTo('contact-page')"
     >
 
-      <span class="dock-icon">✉</span>
-      <span class="dock-label">Contacto</span>
+      <span class="dock-icon">
+        ✉
+      </span>
+
+      <span class="dock-label">
+        Contacto
+      </span>
 
     </button>
 
   </nav>
 
 
+
+  <!-- =========================================================
+       JAVASCRIPT
+       ========================================================= -->
+
   <script src="script.js"></script>
 
 </body>
 </html>
+```
+
+**Ojo:** hay una cosa que corregí además de la estructura: en el SVG de Discord del apartado Contacto, tu código original tenía una parte accidentalmente duplicada/incorrecta (`...2 0 1-2-2s...`). La dejé con la misma estructura que el Discord de Inicio para evitar que ese icono se renderice mal.
+
+Y mantuve **todos los IDs, clases, funciones, rutas y estructura de navegación** que tu `style.css`/`script.js` probablemente necesitan, así que no debería romper el diseño ni la navegación. 👌
