@@ -524,7 +524,7 @@ body {
   margin: 0;
 
   font-size:
-    clamp(2rem, 5vw, 3rem);
+    smp(2rem, 5vw, 3rem);
 
   line-height: 1.1;
 
@@ -1017,17 +1017,11 @@ section:hover {
 
 
 section > img:first-child {
-
   width: 100%;
-
-  aspect-ratio:
-    360 / 256;
-
-  object-fit: cover;
-
-  border-radius:
-    0.25em;
-
+  height: 180px;
+  object-fit: contain;
+  display: block;
+  border-radius: 0.6em;
 }
 
 
@@ -1039,10 +1033,33 @@ section > .button-group:last-child {
 
 
 /* =========================
-   STMC
+   roles colores
    ========================= */
 
 .stmc-role {
+
+  color:
+    #ff0000;
+
+  font-family:
+    "Archivo Black",
+    sans-serif;
+
+  font-size:
+    16px;
+
+  font-weight:
+    bold;
+
+  letter-spacing:
+    1px;
+
+  text-transform:
+    uppercase;
+
+}
+
+.developer {
 
   color:
     #00ff88;
